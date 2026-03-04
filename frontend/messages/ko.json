@@ -1,0 +1,114 @@
+{
+    "common": {
+        "appName": "ND Search",
+        "tagline": "지식의 무게를 덜다. 사내 데이터를 위한 차세대 AI 검색",
+        "loading": "로딩 중...",
+        "error": "오류가 발생했습니다."
+    },
+    "nav": {
+        "search": "통합 검색",
+        "documents": "문서 관리",
+        "documentTypes": "문서 유형 관리",
+        "login": "로그인",
+        "logout": "로그아웃"
+    },
+    "home": {
+        "searchPlaceholder": "검색어를 입력하세요...",
+        "loginPrompt": "로그인하여 더 많은 기능 사용하기",
+        "registerDocument": "📄 문서 등록",
+        "manageTypes": "⚙️ 문서 유형 관리",
+        "tags": {
+            "plm": "PLM 데이터 검색",
+            "erp": "ERP 부품 정보",
+            "ocr": "도면 OCR 분석",
+            "graph": "Neo4j 관계 탐색"
+        }
+    },
+    "login": {
+        "title": "로그인",
+        "userId": "사용자 ID",
+        "password": "비밀번호",
+        "loginButton": "로그인",
+        "loggingIn": "로그인 중...",
+        "error": "로그인 실패",
+        "invalidCredentials": "아이디 또는 비밀번호가 일치하지 않습니다."
+    },
+    "documents": {
+        "title": "문서 관리",
+        "detailTitle": "문서 상세 정보",
+        "newDocument": "+ 새 문서",
+        "search": "문서 검색...",
+        "versionHistory": "버전 이력",
+        "download": "다운로드",
+        "type": "유형",
+        "creator": "작성자",
+        "createdAt": "등록일",
+        "columns": {
+            "docId": "문서번호",
+            "title": "제목",
+            "type": "유형",
+            "creator": "작성자",
+            "version": "버전",
+            "status": "상태",
+            "createdAt": "등록일",
+            "actions": "작업"
+        },
+        "errorFetch": "문서 정보를 불러오는데 실패했습니다.",
+        "errorStatus": "상태 변경 실패",
+        "actions": {
+            "view": "상세보기",
+            "edit": "수정",
+            "delete": "삭제"
+        },
+        "status": {
+            "draft": "임시저장",
+            "pending": "검토중",
+            "approved": "승인됨"
+        }
+    },
+    "documentModal": {
+        "createTitle": "새 문서 등록",
+        "editTitle": "문서 수정",
+        "fields": {
+            "title": "제목",
+            "creator": "작성자",
+            "type": "문서 유형",
+            "remarks": "비고",
+            "files": "첨부파일"
+        },
+        "fileDrop": "파일을 여기에 드래그하거나 클릭하여 선택하세요",
+        "fileSelected": "개 파일 선택됨",
+        "buttons": {
+            "cancel": "취소",
+            "submit": "등록",
+            "submitting": "등록 중..."
+        }
+    },
+    "footer": {
+        "copyright": "© 2026 ND Search AI. Powered by OpenSearch & Llama 3."
+    },
+    "manual": {
+        "title": "사용자 매뉴얼",
+        "close": "닫기",
+        "home": {
+            "title": "홈: 지능형 검색 가이드",
+            "content": "ND Search의 심장을 경험하세요.\n1. **통합 검색**: 중앙 검색창에 자연어로 질문하세요.\n2. **RAG 엔진**: 사내 문서 데이터를 분석하여 답변을 생성합니다.\n3. **Quick Access**: 하단 태그를 클릭하여 특정 소스를 탐색하세요."
+        },
+        "search": {
+            "title": "검색 결과: 지식 관계망 활용",
+            "content": "1. **AI Summary**: 검색 결과의 핵심 요약 브리핑입니다.\n2. **Neo4j 그래프**: 지식 간 연관 관계를 시각적으로 확인하세요.\n3. **필터링**: 왼쪽 메뉴에서 결과를 정제할 수 있습니다."
+        },
+        "documents": {
+            "title": "문서 관리: 라이프사이클 관리",
+            "content": "1. **신규 등록**: '+ 새 문서' 버튼으로 업로드하세요.\n2. **승인 프로세스**: 등록(Draft) -> 승인 요청(Pending) -> 승인(Approved).\n3. **버전 관리**: 수정 시 하위 버전이 자동으로 관리됩니다."
+        },
+        "adminTypes": {
+            "title": "관리자: 문서 유형 제어",
+            "content": "1. **유형 추가**: 신규 유형 코드를 시스템에 등록하세요.\n2. **유형 삭제**: 관리 중인 유형을 제거할 수 있습니다."
+        },
+        "login": {
+            "title": "로그인 및 보안",
+            "content": "1. **역할별 권한**: ADMIN, USER, GUEST에 따라 접근 권한이 달라집니다.\n2. **개인화**: 우측 상단에서 언어 및 테마를 설정하세요."
+        }
+    }
+}

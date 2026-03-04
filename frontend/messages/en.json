@@ -1,0 +1,114 @@
+{
+    "common": {
+        "appName": "ND Search",
+        "tagline": "Lighten the weight of knowledge. Next-gen AI search for enterprise data",
+        "loading": "Loading...",
+        "error": "An error occurred."
+    },
+    "nav": {
+        "search": "Search",
+        "documents": "Documents",
+        "documentTypes": "Document Types",
+        "login": "Login",
+        "logout": "Logout"
+    },
+    "home": {
+        "searchPlaceholder": "Enter search query...",
+        "loginPrompt": "Login to access more features",
+        "registerDocument": "📄 Register Document",
+        "manageTypes": "⚙️ Manage Types",
+        "tags": {
+            "plm": "PLM Data Search",
+            "erp": "ERP Parts Info",
+            "ocr": "Drawing OCR Analysis",
+            "graph": "Neo4j Relationship"
+        }
+    },
+    "login": {
+        "title": "Login",
+        "userId": "User ID",
+        "password": "Password",
+        "loginButton": "Login",
+        "loggingIn": "Logging in...",
+        "error": "Login failed",
+        "invalidCredentials": "Invalid username or password."
+    },
+    "documents": {
+        "title": "Document Management",
+        "detailTitle": "Document Details",
+        "newDocument": "+ New Document",
+        "search": "Search documents...",
+        "versionHistory": "Version History",
+        "download": "Download",
+        "type": "Type",
+        "creator": "Creator",
+        "createdAt": "Created At",
+        "columns": {
+            "docId": "Doc ID",
+            "title": "Title",
+            "type": "Type",
+            "creator": "Creator",
+            "version": "Version",
+            "status": "Status",
+            "createdAt": "Created",
+            "actions": "Actions"
+        },
+        "errorFetch": "Failed to load document information.",
+        "errorStatus": "Failed to update status",
+        "actions": {
+            "view": "View",
+            "edit": "Edit",
+            "delete": "Delete"
+        },
+        "status": {
+            "draft": "Draft",
+            "pending": "Pending",
+            "approved": "Approved"
+        }
+    },
+    "documentModal": {
+        "createTitle": "Register New Document",
+        "editTitle": "Edit Document",
+        "fields": {
+            "title": "Title",
+            "creator": "Creator",
+            "type": "Document Type",
+            "remarks": "Remarks",
+            "files": "Attachments"
+        },
+        "fileDrop": "Drag files here or click to select",
+        "fileSelected": "files selected",
+        "buttons": {
+            "cancel": "Cancel",
+            "submit": "Submit",
+            "submitting": "Submitting..."
+        }
+    },
+    "footer": {
+        "copyright": "© 2026 ND Search AI. Powered by OpenSearch & Llama 3."
+    },
+    "manual": {
+        "title": "User Manual",
+        "close": "Close",
+        "home": {
+            "title": "Home: Intelligent Search Guide",
+            "content": "Experience the heart of ND Search.\n1. **Integrated Search**: Ask questions in natural language.\n2. **RAG Engine**: Analyzes enterprise documents in real-time.\n3. **Quick Access**: Click tags below for fast navigation."
+        },
+        "search": {
+            "title": "Results: Utilizing Knowledge Graphs",
+            "content": "1. **AI Summary**: A summarized briefing of your search results.\n2. **Neo4j Graph**: Visually check relationships in the right sidebar.\n3. **Filtering**: Refine results via the left sidebar."
+        },
+        "documents": {
+            "title": "Documents: Lifecycle Management",
+            "content": "Manage registration to approval.\n1. **Registration**: Click '+ New Document' to upload files.\n2. **Approval Flow**: Starts as 'Draft', becomes 'Approved' after admin review.\n3. **Version Control**: Editing an approved document creates a new version."
+        },
+        "adminTypes": {
+            "title": "Admin: Document Type Control",
+            "content": "Manage categories used throughout the system.\n1. **Add Type**: Register new type codes.\n2. **Delete Type**: Safely remove unused types."
+        },
+        "login": {
+            "title": "Login & Security",
+            "content": "1. **Roles**: Access is based on ADMIN, USER, or GUEST roles.\n2. **Personalization**: Set Language and Theme at the top right."
+        }
+    }
+}

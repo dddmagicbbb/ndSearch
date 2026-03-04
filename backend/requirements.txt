@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+opensearch-py
+neo4j
+httpx
+python-dotenv
+pydantic-settings
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pypdf
+python-docx
+python-pptx
+openpyxl
+Pillow
+pytesseract
+neo4j
